@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.png
+*.jpg
+*.gif
+experiments/
+models/
+.gemini/
